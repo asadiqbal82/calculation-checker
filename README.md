@@ -27,7 +27,7 @@ py -m streamlit run app.py
 Python, Streamlit, pandas, openpyxl, python-docx, pdfplumber, reportlab
 
 ## Note
-The sample files are made up. Do not upload real company documents to the public app.
+The sample files are made up. Please do not upload real company documents to the public app.
 
 ## License
 Apache License 2.0
